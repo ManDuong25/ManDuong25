@@ -1,17 +1,17 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManDuong25/ManDuong25/84bcbf7be806a48664e7df6ad6fd896448640b9b/assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManDuong25/ManDuong25/84bcbf7be806a48664e7df6ad6fd896448640b9b/assets/hero-light.svg">
-    <img alt="DƯƠNG CÔNG MÃN" src="https://raw.githubusercontent.com/ManDuong25/ManDuong25/84bcbf7be806a48664e7df6ad6fd896448640b9b/assets/hero-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManDuong25/ManDuong25/b3cc58f217d98ef8e06e39add2f3de1d5ec5b20c/assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManDuong25/ManDuong25/b3cc58f217d98ef8e06e39add2f3de1d5ec5b20c/assets/hero-light.svg">
+    <img alt="DƯƠNG CÔNG MÃN" src="https://raw.githubusercontent.com/ManDuong25/ManDuong25/b3cc58f217d98ef8e06e39add2f3de1d5ec5b20c/assets/hero-dark.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/ManDuong25/ManDuong25/issues/1">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManDuong25/ManDuong25/84bcbf7be806a48664e7df6ad6fd896448640b9b/assets/quests-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManDuong25/ManDuong25/84bcbf7be806a48664e7df6ad6fd896448640b9b/assets/quests-light.svg">
-      <img alt="Daily Operations // Tactical HUD" src="https://raw.githubusercontent.com/ManDuong25/ManDuong25/84bcbf7be806a48664e7df6ad6fd896448640b9b/assets/quests-dark.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManDuong25/ManDuong25/b3cc58f217d98ef8e06e39add2f3de1d5ec5b20c/assets/quests-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManDuong25/ManDuong25/b3cc58f217d98ef8e06e39add2f3de1d5ec5b20c/assets/quests-light.svg">
+      <img alt="Daily Operations // Tactical HUD" src="https://raw.githubusercontent.com/ManDuong25/ManDuong25/b3cc58f217d98ef8e06e39add2f3de1d5ec5b20c/assets/quests-dark.svg" width="100%">
     </picture>
   </a>
 </p>
