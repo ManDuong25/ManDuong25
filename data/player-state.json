@@ -9,30 +9,30 @@
     "requiredExp": 250,
     "expPercent": "20%",
     "streak": 0,
-    "lastActiveDate": "2026-12-06",
+    "lastActiveDate": "2026-12-07",
     "streakCountedForDate": null,
-    "lastUpdated": "2026-12-05T23:09:14.931Z"
+    "lastUpdated": "2026-12-06T23:16:14.236Z"
   },
   "attributes": {
     "INTELLECT": {
       "completed": 4,
-      "missed": 58,
-      "score": 0.0645
+      "missed": 59,
+      "score": 0.0635
     },
     "VITALITY": {
       "completed": 3,
-      "missed": 59,
-      "score": 0.0484
+      "missed": 60,
+      "score": 0.0476
     },
     "GRIT": {
       "completed": 3,
-      "missed": 59,
-      "score": 0.0484
+      "missed": 60,
+      "score": 0.0476
     },
     "OUTPUT": {
       "completed": 2,
-      "missed": 59,
-      "score": 0.0328
+      "missed": 60,
+      "score": 0.0323
     }
   },
   "quests": [
