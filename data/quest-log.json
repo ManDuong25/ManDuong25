@@ -4,7 +4,7 @@
     "timezone": "Asia/Ho_Chi_Minh",
     "totalCompletedLifetime": 10,
     "createdAt": "2026-10-05T06:30:00.000Z",
-    "lastUpdated": "2026-12-12T08:42:08.715Z"
+    "lastUpdated": "2026-12-13T06:49:24.549Z"
   },
   "dailyLogs": {
     "2026-10-05": {
@@ -2754,6 +2754,42 @@
           "completed": 2,
           "missed": 65,
           "score": 0.0299
+        }
+      }
+    },
+    {
+      "id": "evt_1797144564549_rollover",
+      "timestamp": "2026-12-13T06:49:24.549Z",
+      "timeVN": "13:49:24",
+      "dateVN": "2026-12-13",
+      "action": "MIDNIGHT_RESET",
+      "fromDay": "2026-12-12",
+      "toDay": "2026-12-13",
+      "diffDays": 1,
+      "yesterdayYield": 0,
+      "allClearedYesterday": false,
+      "streakResult": 0,
+      "totalExpAfterRoll": 500,
+      "attributesSnapshot": {
+        "INTELLECT": {
+          "completed": 4,
+          "missed": 65,
+          "score": 0.058
+        },
+        "VITALITY": {
+          "completed": 3,
+          "missed": 66,
+          "score": 0.0435
+        },
+        "GRIT": {
+          "completed": 3,
+          "missed": 66,
+          "score": 0.0435
+        },
+        "OUTPUT": {
+          "completed": 2,
+          "missed": 66,
+          "score": 0.0294
         }
       }
     }
